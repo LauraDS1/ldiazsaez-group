@@ -3,7 +3,10 @@
     "title": "Discovery, characterisation and optimisation of bicyclic peptide inhibitors that disarm Staphylococcus aureus α-hemolysin",
     "authors": "Jonathan Whiteside, Nick Lewis, L. Diaz Saez, Hector Newman, Sarah Newell, Tazmin T. Martin, Jack Butler, Michael J. Skynner, Michael J. Dawson, Paul Beswick, Christopher Gerard Dowson, Catherine E Rowland",
     "year": 2026,
-    "venue": "",
+    "venue": {
+      "publisher": "bioRxiv",
+      "yearOfPublication": 2026
+    },
     "url": "https://doi.org/10.64898/2026.03.09.710508",
     "eprint_url": "https://doi.org/10.64898/2026.03.09.710508",
     "cited_by": 0,
@@ -16,12 +19,12 @@
     "venue": "Frontiers in Plant Science",
     "url": "https://doi.org/10.3389/fpls.2025.1598744",
     "eprint_url": "https://doi.org/10.3389/fpls.2025.1598744",
-    "cited_by": 1,
+    "cited_by": 2,
     "source": "openalex"
   },
   {
     "title": "Transcriptomic and enzymological evidence for plastid peptidoglycan synthesis in the gymnosperm Picea abies",
-    "authors": "Yayoi Sugita, Mandy J. Dowson-Day, Ichiro Kajisa, Katsuaki Takechi, E Yilan, Jingzhi Zhao, Jiaqi Wang, Xiaofei Lin, L. Diaz Saez, Adrian John Lloyd, Christopher Gerard Dowson, Hiroyoshi Takano",
+    "authors": "Yayoi Sugita, Mandy J. Dowson-Day, Ichiro Kajisa, Katsuaki Takechi, E Yilan, Jingzhi Zhao, Jiaqi Wang, Xiaofei Lin, L. Diaz Saez, Adrian J. Lloyd, Christopher Gerard Dowson, Hiroyoshi Takano",
     "year": 2025,
     "venue": "The Plant Journal",
     "url": "https://doi.org/10.1111/tpj.70588",
@@ -32,7 +35,7 @@
   {
     "title": "Phänomik‐basierte Entdeckung neuer orthosterischer Cholinkinase Inhibitoren",
     "authors": "Ludwig G. Bauer, Jennifer Ward, L. Diaz Saez, Yvonne Sundström, Tuomas Aleksi Tolvanen, Juan Carlos Alarcón Barrera, Sarantos Kostidis, Catherine M. Rogers, Ioanna Panagakou, Usha Singh, Elisabeth M. Rothweiler, Alejandro Gonzalez Orta, H. Ümit Kanıskan, Jianping Hu, Jian Jin, Sonja Sievers, Herbert Waldmann, Martin A. Giera, M. Sundström, Louise Berg, K. Huber",
-    "year": 2024,
+    "year": 2025,
     "venue": "Angewandte Chemie",
     "url": "https://doi.org/10.1002/ange.202420149",
     "eprint_url": "https://doi.org/10.1002/ange.202420149",
@@ -41,12 +44,12 @@
   },
   {
     "title": "Phenomics‐Based Discovery of Novel Orthosteric Choline Kinase Inhibitors",
-    "authors": "Ludwig G. Bauer, Jennifer Ward, L. Diaz Saez, Yvonne Sundström, Tuomas Aleksi Tolvanen, Juan Carlos Alarcón Barrera, Sarantos Kostidis, Catherine M. Rogers, Ioanna Panagakou, Usha Singh, Elisabeth M. Rothweiler, Alejandro Gonzalez Orta, H. Ümit Kanıskan, Jianping Hu, Jian Jun Jin, Sonja Sievers, Herbert Waldmann, Martin A. Giera, Michael Sundström, Louise Berg, K. Huber",
-    "year": 2024,
+    "authors": "Ludwig G. Bauer, Jennifer Ward, L. Diaz Saez, Yvonne Sundström, Tuomas Aleksi Tolvanen, Juan Carlos Alarcón Barrera, Sarantos Kostidis, Catherine M. Rogers, Ioanna Panagakou, Usha Singh, Elisabeth M. Rothweiler, Alejandro Gonzalez Orta, H. Ümit Kanıskan, Jianping Hu, Jian Jun Jin, Sonja Sievers, Herbert Waldmann, Martin A. Giera, M. Sundström, Louise Berg, K. Huber",
+    "year": 2025,
     "venue": "Angewandte Chemie International Edition",
     "url": "https://doi.org/10.1002/anie.202420149",
     "eprint_url": "https://doi.org/10.1002/anie.202420149",
-    "cited_by": 2,
+    "cited_by": 3,
     "source": "openalex"
   },
   {
@@ -56,7 +59,7 @@
     "venue": "Bioorganic &amp; Medicinal Chemistry Letters",
     "url": "https://doi.org/10.1016/j.bmcl.2023.129546",
     "eprint_url": "https://doi.org/10.1016/j.bmcl.2023.129546",
-    "cited_by": 13,
+    "cited_by": 12,
     "source": "openalex"
   },
   {
@@ -66,7 +69,7 @@
     "venue": "Journal of Medicinal Chemistry",
     "url": "https://doi.org/10.1021/acs.jmedchem.2c01421",
     "eprint_url": "https://doi.org/10.1021/acs.jmedchem.2c01421",
-    "cited_by": 19,
+    "cited_by": 20,
     "source": "openalex"
   },
   {
@@ -76,12 +79,12 @@
     "venue": "ACS Chemical Biology",
     "url": "https://doi.org/10.1021/acschembio.0c00498",
     "eprint_url": "https://doi.org/10.1021/acschembio.0c00498",
-    "cited_by": 15,
+    "cited_by": 18,
     "source": "openalex"
   },
   {
     "title": "Characterisation and application of recombinant FVIII‐neutralising antibodies from haemophilia A inhibitor patients",
-    "authors": "Carmen Helena Coxon, Xinren Yu, James Beavis, L. Diaz Saez, Andrew Riches‐Duit, Chris Ball, Scott L. Diamond, Sanj Raut",
+    "authors": "Carmen Helena Coxon, Xinren Yu, James Beavis, L. Diaz Saez, Andrew Riches‐Duit, Chris Ball, Scott L. Diamond, S. Raut",
     "year": 2021,
     "venue": "British Journal of Haematology",
     "url": "https://doi.org/10.1111/bjh.17227",
@@ -96,17 +99,17 @@
     "venue": "Journal of Medicinal Chemistry",
     "url": "https://doi.org/10.1021/acs.jmedchem.0c00144",
     "eprint_url": "https://doi.org/10.1021/acs.jmedchem.0c00144",
-    "cited_by": 41,
+    "cited_by": 48,
     "source": "openalex"
   },
   {
     "title": "Discovery of novel immunopharmacological ligands targeting the IL-17 inflammatory pathway",
-    "authors": "Elia Álvarez-Coiradas, Cristian Robert Munteanu, L. Diaz Saez, Alejandro Pazos, K. Huber, Marı́a Isabel Loza, Eduardo Domínguez",
+    "authors": "Elia Álvarez-Coiradas, Cristian Robert Munteanu, L. Diaz Saez, Alejandro Pazos, K. Huber, María Isabel Loza, Eduardo Domínguez",
     "year": 2020,
     "venue": "International Immunopharmacology",
     "url": "https://doi.org/10.1016/j.intimp.2020.107026",
     "eprint_url": "https://doi.org/10.1016/j.intimp.2020.107026",
-    "cited_by": 10,
+    "cited_by": 12,
     "source": "openalex"
   },
   {
@@ -116,7 +119,7 @@
     "venue": "Chemical Science",
     "url": "https://doi.org/10.1039/d0sc01232g",
     "eprint_url": "https://doi.org/10.1039/d0sc01232g",
-    "cited_by": 22,
+    "cited_by": 24,
     "source": "openalex"
   },
   {
@@ -131,22 +134,25 @@
   },
   {
     "title": "Deletion of the deISGylating enzyme USP18 enhances tumour cell antigenicity and radiosensitivity",
-    "authors": "Adán Pinto-Fernández, Mariolina Salio, Tom Partridge, Jianzhou Chen, George Vere, Helene Greenwood, Cyriel Sebastiaan Olie, Andreas Damianou, Hannah Claire Scott, Henry Jack Pegg, Alessandra Chiarenza, L. Diaz Saez, Paul Smith, Claudia González-López, Bhavisha Patel, Emma Anderton, Neil P. Jones, Tim R. Hammonds, K. Huber, Ruth J. Muschel, Persephone Borrow, Vincenzo Cerundolo, Benedikt Mathias Kessler",
+    "authors": "Adán Pinto-Fernández, Mariolina Salio, Tom Partridge, Jianzhou Chen, George Vere, Helene Greenwood, Cyriel Sebastiaan Olie, Andreas Damianou, Hannah Claire Scott, Henry J. Pegg, Alessandra Chiarenza, L. Diaz Saez, Paul Smith, Claudia González-López, Bhavisha Patel, Emma Anderton, Neil P. Jones, Tim R. Hammonds, K. Huber, Ruth J. Muschel, Persephone Borrow, Vincenzo Cerundolo, Benedikt Mathias Kessler",
     "year": 2020,
     "venue": "British Journal of Cancer",
     "url": "https://doi.org/10.1038/s41416-020-01167-y",
     "eprint_url": "https://doi.org/10.1038/s41416-020-01167-y",
-    "cited_by": 60,
+    "cited_by": 67,
     "source": "openalex"
   },
   {
-    "title": "Deep analysis of the USP18-dependent ISGylome and proteome unveils important roles for USP18 in tumour cell antigenicity and radiosensitivity",
-    "authors": "Adán Pinto-Fernández, Mariolina Salio, Tom Partridge, Jianzhou Chen, George Vere, Helene Greenwood, Cyriel Sebastiaan Olie, Andreas Damianou, Hannah Claire Scott, Henry Jack Pegg, Alessandra Chiarenza, L. Diaz Saez, Paul Smith, Claudia González-López, Bhavisha Patel, Emma Anderton, Neil P. Jones, Tim R. Hammonds, K. Huber, Ruth J. Muschel, Persephone Borrow, Vincenzo Cerundolo, Benedikt Mathias Kessler",
+    "title": "Deletion of the deISGylating enzyme USP18 enhances tumour cell antigenicity and radiosensitivity",
+    "authors": "Adán Pinto-Fernández, Mariolina Salio, Tom Partridge, Jianzhou Chen, George Vere, Helene Greenwood, Cyriel Sebastiaan Olie, Andreas Damianou, Hannah Claire Scott, Henry J. Pegg, Alessandra Chiarenza, L. Diaz Saez, Paul Smith, Claudia González-López, Bhavisha Patel, Emma Anderton, Neil P. Jones, Tim R. Hammonds, K. Huber, Ruth J. Muschel, Persephone Borrow, Vincenzo Cerundolo, Benedikt Mathias Kessler",
     "year": 2020,
-    "venue": "",
+    "venue": {
+      "publisher": "bioRxiv",
+      "yearOfPublication": 2020
+    },
     "url": "https://doi.org/10.1101/2020.03.31.005629",
-    "eprint_url": "https://doi.org/10.1101/2020.03.31.005629",
-    "cited_by": 4,
+    "eprint_url": "https://doi.org/10.1038/s41416-020-01167-y",
+    "cited_by": 67,
     "source": "openalex"
   },
   {
@@ -156,7 +162,7 @@
     "venue": "Journal of the American Chemical Society",
     "url": "https://doi.org/10.1021/jacs.9b02822",
     "eprint_url": "https://doi.org/10.1021/jacs.9b02822",
-    "cited_by": 335,
+    "cited_by": 334,
     "source": "openalex"
   },
   {
@@ -186,7 +192,7 @@
     "venue": "Angewandte Chemie International Edition",
     "url": "https://doi.org/10.1002/anie.201810617",
     "eprint_url": "https://doi.org/10.1002/anie.201810617",
-    "cited_by": 95,
+    "cited_by": 94,
     "source": "openalex"
   },
   {
@@ -196,7 +202,7 @@
     "venue": "Journal of Medicinal Chemistry",
     "url": "https://doi.org/10.1021/acs.jmedchem.7b01884",
     "eprint_url": "https://doi.org/10.1021/acs.jmedchem.7b01884",
-    "cited_by": 33,
+    "cited_by": 32,
     "source": "openalex"
   },
   {
@@ -206,7 +212,7 @@
     "venue": "ACS Chemical Biology",
     "url": "https://doi.org/10.1021/acschembio.7b00708",
     "eprint_url": "https://doi.org/10.1021/acschembio.7b00708",
-    "cited_by": 92,
+    "cited_by": 90,
     "source": "openalex"
   },
   {
@@ -216,7 +222,7 @@
     "venue": "Journal of Medicinal Chemistry",
     "url": "https://doi.org/10.1021/acs.jmedchem.7b00306",
     "eprint_url": "https://doi.org/10.1021/acs.jmedchem.7b00306",
-    "cited_by": 71,
+    "cited_by": 74,
     "source": "openalex"
   },
   {
@@ -246,7 +252,7 @@
     "venue": "Biochemical Journal",
     "url": "https://doi.org/10.1042/bj20140511",
     "eprint_url": "https://doi.org/10.1042/bj20140511",
-    "cited_by": 12,
+    "cited_by": 13,
     "source": "openalex"
   }
 ]
